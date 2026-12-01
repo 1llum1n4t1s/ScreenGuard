@@ -2,7 +2,7 @@
   "name": "screen-curtain",
   "version": "1.0.20",
   "type": "commonjs",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "description": "Chrome extension to shade/cover page content with a resizable overlay",
   "homepage": "https://github.com/1llum1n4t1s/ScreenGuard",
   "repository": {
