@@ -5,7 +5,7 @@
     "": {
       "name": "screen-curtain",
       "devDependencies": {
-        "@kagayoi/support-extension": "1.0.12",
+        "@kagayoi/support-extension": "1.0.13",
         "puppeteer": "^25.19.0",
         "sharp": "^0.35.5",
       },
@@ -72,7 +72,7 @@
 
     "@img/sharp-win32-x64": ["@img/sharp-win32-x64@0.35.5", "", { "os": "win32", "cpu": "x64" }, "sha512-x76eH0vEiHlcMQu8Y8IenntaACtddpT6W0wmXtWrnKcnKI7ME5DdgqhAD6SEWOEl1v2zDvkZDhFA9KnURwpfqg=="],
 
-    "@kagayoi/support-extension": ["@kagayoi/support-extension@1.0.12", "", { "bin": { "kagayoi-support-sync": "bin/kagayoi-support-sync.mjs" } }, "sha512-EwYHu6bbHb/+NydLL5C3isALcPhxKB4tQLu3FRrDt4qzwxzY1k5cIr++JHi21C3ILYTqCjuN+9ewzmHJco9OQg=="],
+    "@kagayoi/support-extension": ["@kagayoi/support-extension@1.0.13", "", { "bin": { "kagayoi-support-sync": "bin/kagayoi-support-sync.mjs" } }, "sha512-N8cCKCIlBFb+R64eBO2Q1HicthOEZi+1FNEwv1i/g18yNx73t9wSHbLzhrvoLvqZcI0w4iEfyDsH5fGKoDq80Q=="],
 
     "@puppeteer/browsers": ["@puppeteer/browsers@3.3.0", "", { "dependencies": { "modern-tar": "^0.8.6", "yargs": "^18.0.0" }, "peerDependencies": { "proxy-agent": ">=8.0.1", "yauzl": "^2.10.0 || ^3.4.0" }, "optionalPeers": ["proxy-agent", "yauzl"], "bin": { "browsers": "lib/main-cli.js" } }, "sha512-ZiOVHQ5KmsinwZJMwRc/a3xsGHbi9dRuAyf2gq4i9J5vRaI4r7SSIaJUniF1JVClG+qNoVdtBBWfL08N9Oib6g=="],
 
