@@ -14,23 +14,45 @@
     "sync:support": "bun --preserve-symlinks-main ./node_modules/@kagayoi/support-extension/bin/kagayoi-support-sync.mjs",
     "generate-icons": "bun scripts/generate-icons.js",
     "generate-screenshots": "bun webstore/generate-screenshots.mjs",
-    "build": "bun --bun run sync:support && bun --bun run generate-icons && bun --bun run generate-screenshots"
+    "build": "bun --bun run sync:support && bun --bun run generate-icons && bun --bun run generate-screenshots",
+    "build:firefox": "bun scripts/build-firefox.js",
+    "test:dependencies": "bun test ./scripts/dependency-security.test.cjs"
   },
   "devDependencies": {
     "@kagayoi/support-extension": "1.0.13",
     "puppeteer": "^25.19.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.5",
+    "web-ext": "10.9.0"
   },
   "keywords": [
     "chrome-extension",
+    "firefox-extension",
     "screen-shade",
     "overlay",
     "privacy"
   ],
   "author": "ゆろち <yuro.7878@gmail.com>",
   "license": "MIT",
+  "overrides": {
+    "node-forge": "1.4.4",
+    "cross-spawn@7": ">=7.1.2 <8",
+    "css-what": ">=8.1.0",
+    "adm-zip": ">=0.6.1",
+    "brace-expansion": ">=5.0.8",
+    "shell-quote": ">=1.8.5",
+    "fast-uri@3": ">=3.1.6 <4",
+    "js-yaml@4": ">=4.3.2 <5",
+    "minimatch": "^11.0.12",
+    "multimatch": "^8.0.0"
+  },
   "trustedDependencies": [
     "sharp",
-    "puppeteer"
-  ]
+    "puppeteer",
+    "spawn-sync"
+  ],
+  "patchedDependencies": {
+    "@eslint/eslintrc@3.3.7": "patches/@eslint%2Feslintrc@3.3.7.patch",
+    "deepmerge@4.3.1": "patches/deepmerge@4.3.1.patch",
+    "@eslint/config-array@0.21.2": "patches/@eslint%2Fconfig-array@0.21.2.patch"
+  }
 }

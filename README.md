@@ -1,6 +1,6 @@
 # スクリーンカーテン
 
-ページをオーバーレイで覆い隠す Chrome 拡張機能です。
+ページをオーバーレイで覆い隠す Chrome / Firefox 拡張機能です。
 見たくない情報を隠したり、離席時のプライバシー保護に活用できます。
 
 ## 機能
@@ -28,6 +28,10 @@
 ## インストール
 
 配布 ZIP を利用する場合は、展開してから Chrome で `chrome://extensions` を開き、「デベロッパー モード」を有効にしてください。「パッケージ化されていない拡張機能を読み込む」から、`manifest.json` が入っているフォルダーを選択します。
+
+### Firefox（142 以降）
+
+Firefox 版は同じ `src/` を使い、`manifest.firefox.json` で動作します。`bun scripts/build-firefox.js` で `firefox-build/` を作り、`about:debugging` の「一時的なアドオンを読み込む」から `firefox-build/manifest.json` を選びます。`about:` などの内部ページと addons.mozilla.org では利用できません。お問い合わせの送信時に、Firefox のデータ収集に関する許可画面が表示されます。詳細は [docs/agents/firefox-amo.md](docs/agents/firefox-amo.md) を参照してください。
 
 ソースからの生成手順は [DESIGN.md のビルドと公開](DESIGN.md#ビルドと公開)、開発・検証の規約は [AGENTS.md](AGENTS.md) を参照してください。
 

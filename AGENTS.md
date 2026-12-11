@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-スクリーンカーテン (Screen Curtain) は Chrome 拡張機能 (Manifest V3)。ページ上にリサイズ・ドラッグ可能なオーバーレイを表示して内容を覆い隠す。3テーマ (Light/Dark/Glass blur) 対応。オーバーレイの位置・サイズ・テーマは `chrome.storage.local` で自動保存・復元される。UI は日本語。
+スクリーンカーテン (Screen Curtain) は Chrome / Firefox 拡張機能 (Manifest V3)。Firefox 版は `manifest.firefox.json` と background.js の `importScripts` 分岐だけで共通の `src/` を使う。Firefox manifest・AMO 登録・掲載情報を扱う前に [docs/agents/firefox-amo.md](docs/agents/firefox-amo.md) を読む。ページ上にリサイズ・ドラッグ可能なオーバーレイを表示して内容を覆い隠す。3テーマ (Light/Dark/Glass blur) 対応。オーバーレイの位置・サイズ・テーマは `chrome.storage.local` で自動保存・復元される。UI は日本語。
 
 ## Build Commands
 
@@ -12,6 +12,9 @@
 bun --bun run sync:support             # @kagayoi/support-extension → src/shared/ を同期
 bun --bun run build                # 共通問い合わせ部品の同期 + アイコン + スクリーンショット一括生成
 bun --bun run generate-icons       # icons/icon.svg → icons/icon-{16,48,128}.png (sharp)
+bun scripts/build-firefox.js       # manifest.firefox.json + _locales/icons/src → firefox-build/（Git 管理外）
+bun --bun run web-ext lint --source-dir=firefox-build   # Firefox 配布前の検証（エラー0）
+bun run test:dependencies          # web-ext 依存のセキュリティ patch の検証
 bun --bun run generate-screenshots # webstore/store-assets.json → webstore/images/<locale>/screenshot-01..05.png と tile-*.png（vitrina・Puppeteer・Windows のみ release）
 ```
 
@@ -23,8 +26,9 @@ bun --bun run generate-screenshots # webstore/store-assets.json → webstore/ima
 
 ## Version Management
 
-バージョン番号は以下の2ファイルに記載されており、**必ず同時に更新**すること:
+バージョン番号は以下の3ファイルに記載されており、**必ず同時に更新**すること:
 - `manifest.json` — Chrome 拡張機能のバージョン
+- `manifest.firefox.json` — Firefox 拡張機能のバージョン
 - `package.json` — パッケージのバージョン
 
 `bun.lock` は `bun install` 時に自動同期される。

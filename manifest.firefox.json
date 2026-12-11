@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "default_locale": "en",
+  "name": "__MSG_appName__",
+  "description": "__MSG_appDescription__",
+  "version": "1.0.20",
+  "homepage_url": "https://github.com/1llum1n4t1s/ScreenGuard",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{dc75b7e9-672a-4880-972f-3d01db64d191}",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"],
+        "optional": ["personallyIdentifyingInfo", "authenticationInfo", "personalCommunications", "technicalAndInteraction"]
+      }
+    }
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    },
+    "default_title": "__MSG_defaultTitle__",
+    "default_popup": "src/popup/popup.html"
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "background": {
+    "scripts": ["src/shared/ui-localizer.js", "src/lib/actions.js", "src/background/background.js"]
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://support.kagayoi.com/*"
+  ]
+}

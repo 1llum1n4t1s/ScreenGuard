@@ -12,3 +12,8 @@ webstore/.capture-ext/
 webstore/.work/
 # 手作りのメイン画像（再生成できないため images/ の外へ退避して保持）
 webstore/manual/
+
+# Firefox 提出用の生成物
+firefox-build/
+web-ext-artifacts/
+*.xpi

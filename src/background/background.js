@@ -1,5 +1,9 @@
-importScripts("/src/shared/ui-localizer.js");
-importScripts("/src/lib/actions.js");
+// Chrome は Service Worker なので importScripts で読み込む。
+// Firefox は manifest の background.scripts が同じ順で先に読み込むため importScripts は存在しない。
+if (typeof importScripts === "function") {
+  importScripts("/src/shared/ui-localizer.js");
+  importScripts("/src/lib/actions.js");
+}
 
 const INJECTABLE_PROTOCOLS = Object.freeze(["http:", "https:", "file:"]);
 

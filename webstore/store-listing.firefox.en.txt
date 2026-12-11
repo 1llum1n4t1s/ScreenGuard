@@ -1,0 +1,80 @@
+============================================================
+Firefox AMO Listing (English)
+* For Chrome Web Store, see webstore/store-listing.txt and webstore/store-listing.description.en.txt
+* For Japanese, see webstore/store-listing.firefox.ja.txt
+* The Firefox edition sets a minimum version of Firefox 142 via browser_specific_settings.gecko
+============================================================
+
+■ Name (50 chars max)
+Screen Curtain
+
+■ Summary (250 chars max)
+Cover any page with a movable, resizable overlay. Three themes (Light, Dark and Glass), drag to move and resize, and your position, size and theme are remembered. No data is collected for ads, analytics or telemetry.
+
+■ Description (16,000 chars max)
+Screen Curtain is a Firefox extension that covers the page with an overlay.
+Use it to hide information you would rather not show, or to protect your privacy when you step away.
+
+■ Key features
+
+・Three themes (Light / Dark / Glass)
+  Switch the look of the overlay to suit your taste.
+  With the Glass theme, you can adjust the blur strength with a slider (1 to 20 px).
+
+・Drag to move and resize
+  Drag the overlay to move it anywhere you like.
+  Eight handles on the corners and edges let you resize it freely.
+  The overlay follows when you resize the window.
+
+・Settings remembered automatically
+  Position, size, theme and blur strength are saved automatically.
+  The overlay appears in the same state next time.
+  The popup's "Reset" button restores the position and size, and the saved blur strength, to their defaults.
+
+■ How to use
+
+1. Click the toolbar icon
+2. Choose a theme (for Glass, you can also adjust the blur strength)
+3. Press the "Show overlay" button
+
+To close the overlay, click the × button at the top right or press the Escape key.
+
+■ Notes for Firefox (important)
+
+・Requires Firefox 142 or later (needed for Firefox's data-collection permission prompt).
+・The extension cannot be used on pages where Firefox does not let extensions run scripts, such as internal pages (about:) and the Mozilla add-ons site (addons.mozilla.org). If the overlay cannot be shown, the popup displays the reason.
+・When you submit the contact form, Firefox shows its data-collection permission prompt. If you decline, the message is not sent, but showing the overlay and saving settings are not affected.
+・Showing the overlay, saving settings and the scope of external communication are the same as in the Chrome edition.
+
+■ Contact
+You can report problems or send questions from "Contact support" at the bottom of the popup. The first time, you enter a confirmation code sent to you by email.
+
+■ Privacy
+・Showing the overlay and saving settings are handled entirely on your device
+・Only when you choose to submit the contact form, the email address, optional name, message and confirmation code you enter are sent to Kagayoi Support (https://support.kagayoi.com)
+・No data is collected or sent for advertising, analytics or telemetry
+・No remote code is loaded
+Privacy policy: https://privacy.kagayoi.com/screenguard
+
+■ License
+MIT License
+
+■ Requirements
+Firefox 142 or later.
+
+■ Category
+Privacy & Security (privacy-security)
+
+■ Homepage
+https://github.com/1llum1n4t1s/ScreenGuard
+
+■ Support URL
+https://github.com/1llum1n4t1s/ScreenGuard/issues
+
+■ Data collection permissions (data_collection_permissions in the manifest)
+・Required: none
+・Optional (Firefox asks only when you submit the contact form):
+  - personallyIdentifyingInfo: email address and optional name
+  - authenticationInfo: six-digit confirmation code and authentication session
+  - personalCommunications: subject and message
+  - technicalAndInteraction: environment information such as browser and OS type and version, extension version and locale
