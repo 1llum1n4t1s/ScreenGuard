@@ -16,7 +16,6 @@ Screen Curtain is a Firefox extension that covers the page with an overlay.
 Use it to hide information you would rather not show, or to protect your privacy when you step away.
 
 ■ Key features
-
 ・Three themes (Light / Dark / Glass)
   Switch the look of the overlay to suit your taste.
   With the Glass theme, you can adjust the blur strength with a slider (1 to 20 px).
@@ -32,7 +31,6 @@ Use it to hide information you would rather not show, or to protect your privacy
   The popup's "Reset" button restores the position and size, and the saved blur strength, to their defaults.
 
 ■ How to use
-
 1. Click the toolbar icon
 2. Choose a theme (for Glass, you can also adjust the blur strength)
 3. Press the "Show overlay" button
@@ -40,7 +38,6 @@ Use it to hide information you would rather not show, or to protect your privacy
 To close the overlay, click the × button at the top right or press the Escape key.
 
 ■ Notes for Firefox (important)
-
 ・Requires Firefox 142 or later (needed for Firefox's data-collection permission prompt).
 ・The extension cannot be used on pages where Firefox does not let extensions run scripts, such as internal pages (about:) and the Mozilla add-ons site (addons.mozilla.org). If the overlay cannot be shown, the popup displays the reason.
 ・When you submit the contact form, Firefox shows its data-collection permission prompt. If you decline, the message is not sent, but showing the overlay and saving settings are not affected.
@@ -78,3 +75,4 @@ https://github.com/1llum1n4t1s/ScreenGuard/issues
   - authenticationInfo: six-digit confirmation code and authentication session
   - personalCommunications: subject and message
   - technicalAndInteraction: environment information such as browser and OS type and version, extension version and locale
+=== END ===

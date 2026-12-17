@@ -34,10 +34,8 @@ bun --bun run web-ext lint --source-dir=firefox-build
 
 ## 掲載情報の更新
 
-`--dry-run` は資格情報・ネットワークなしで入力を検証する。スクリーンショットは更新しないため、AMO Developer Hub から手動アップロードする（`webstore/images/<ロケール>/screenshot-NN.png`）。AMO 更新は公開依頼時のみ実行し、事前に同じコマンドへ `--dry-run` を付けて入力を確認する。
+AMO の掲載情報の更新は公開依頼時のみ、Edictora の `amo` で行う（手順は vava Skill の Firefox AMO 節）。対象と正本は `%APPDATA%\Edictora\config.json` の `amoAddons` にある `screen-curtain` の設定で、公開前に `edictora_amo_diff`（`edictora amo diff --item 'screen-curtain'`）で差分を確認する。`push` は下書きがなく即公開されうる。
 
-```powershell
-bun "$HOME/.agents/skills/vava/scripts/update-amo-listing.mjs" --slug 'screen-curtain' --listing 'ja=webstore/store-listing.firefox.ja.txt' --listing 'en-US=webstore/store-listing.firefox.en.txt' --privacy 'ja=docs/privacy-policy.md' --name 'ja=スクリーンカーテン' --name 'en-US=Screen Curtain' --homepage 'https://github.com/1llum1n4t1s/ScreenGuard' --support-url 'https://github.com/1llum1n4t1s/ScreenGuard/issues' --category 'privacy-security'
-```
+掲載文の正本は `webstore/store-listing.firefox.{ja,en}.txt`。`■` 見出しと末尾の `=== END ===` は抽出範囲の目印なので形を変えない。スクリーンショットはこの設定の対象外で、AMO Developer Hub から手動でアップロードする。
 
 英語のプライバシーポリシーはこのリポジトリに無い（公開 URL は https://privacy.kagayoi.com/screenguard）。
